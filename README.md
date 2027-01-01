@@ -6,6 +6,14 @@ My Personal Gamedev Portfolio.
 
 Here you can find my current portfolio projects. 
 
+### Table of Contents
+
+1. Hideaway
+2. Okkult
+3. The Evil Fishing Game
+4. HTS Tactics RPG
+5. Dont' Look
+
 ## Getting Started
 
 ### Dependencies
